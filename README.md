@@ -1,4 +1,17 @@
-# RelayCLI
+<div align="center">
+
+# ⚡ RelayCLI
+
+**A configurable AI coding agent for your terminal and desktop.**
+
+![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat&logo=python&logoColor=white)
+![Ollama Local AI](https://img.shields.io/badge/Ollama-Local%20AI-111827?style=flat&logo=ollama&logoColor=white)
+![MCP Connectors](https://img.shields.io/badge/MCP-Connectors-6366F1?style=flat)
+![Interface CLI](https://img.shields.io/badge/Interface-CLI-4B5563?style=flat)
+
+</div>
+
+---
 
 RelayCLI is a provider-agnostic coding agent for the terminal and desktop. Run
 it inside any project, choose the model you want, and let it read files, edit
