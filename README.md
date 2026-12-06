@@ -9,6 +9,12 @@ few RelayCLI-specific ideas: persistent settings, optional multi-agent relay,
 local Ollama support, desktop UI, MCP connectors, and explicit permission
 control for every write or command.
 
+[Quick start](#quick-start) · [Desktop UI](#desktop-ui) · [Permissions](#permission-modes) · [Development](#development)
+
+![RelayCLI desktop interface with chat, task lanes, and model controls](screenshots/user-redesign-final.png)
+
+*Existing repository capture of the local desktop interface. Model availability and provider charges depend on your configuration.*
+
 ## Why RelayCLI
 
 - **Bring your own model**: OpenAI, Anthropic, Gemini, Groq, Mistral,
@@ -26,11 +32,16 @@ control for every write or command.
 
 ## Quick Start
 
-Install:
+Requires **Python 3.12+** and Git. With `uv` installed:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/joshuasetiawann/relaycli/main/scripts/install.sh | sh
+git clone https://github.com/joshuasetiawann/relaycli.git
+cd relaycli
+uv tool install .
+relaycli init
 ```
+
+Choose a provider and configure its key, or use a locally running Ollama model. See [installation options](#installation-options) for pipx and virtual environments.
 
 Start in a project:
 
@@ -54,7 +65,7 @@ relaycli init
 relaycli doctor
 ```
 
-The installer clones RelayCLI, installs the `relaycli` command, smoke-checks
+The optional [shell installer](scripts/install.sh) clones RelayCLI, installs the `relaycli` command, smoke-checks
 the install, and opens setup. If `uv` or `pipx` is unavailable, it falls back to
 a private virtualenv under `~/.relaycli/venv`.
 
